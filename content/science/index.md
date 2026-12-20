@@ -113,4 +113,4 @@
 
 ### Astronomy Simulations
 - [Scale of the Universe](https://scaleofuniverse.com/) - Interactive website to explore the size and scale of objects relative to each other.
-- [Vastness](https://apps.apple.com/app/vastness/id6847782714) - Interactive cosmic size-comparison app for iPhone and iPad exploring planets, moons, stars and black holes at true scale, with real-time relativistic black hole rendering (one-time purchase, works offline).
+- [Vastness](https://apps.apple.com/app/vastness/id6847782714) - Interactive cosmic size-comparison app for iPhone, iPad and Mac exploring planets, moons, stars and black holes at true scale, with real-time general-relativity black hole rendering and a Cinema Mode for TVs and second displays (one-time Universal Purchase, works offline).
